@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm start *)",
+      "Bash(timeout 60 npx react-scripts build)",
+      "Bash(git add *)"
+    ]
+  }
+}

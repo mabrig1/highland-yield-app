@@ -1,0 +1,14 @@
+[
+  { "id": "jos", "name": "Jos", "temp": 21, "humidity": 55, "rainfall": 1300, "altitude": 1280, "zone": "Highland", "is_reference": true, "is_primary_target": false },
+  { "id": "mambilla", "name": "Mambilla Plateau", "temp": 18, "humidity": 65, "rainfall": 1800, "altitude": 1600, "zone": "Highland", "is_reference": false, "is_primary_target": false },
+  { "id": "obudu", "name": "Obudu", "temp": 20, "humidity": 70, "rainfall": 2000, "altitude": 1460, "zone": "Highland", "is_reference": false, "is_primary_target": false },
+  { "id": "abuja", "name": "Abuja", "temp": 27, "humidity": 55, "rainfall": 1200, "altitude": 840, "zone": "Mid-altitude", "is_reference": false, "is_primary_target": false },
+  { "id": "nsukka", "name": "Nsukka", "temp": 26, "humidity": 65, "rainfall": 1500, "altitude": 380, "zone": "Mid-altitude", "is_reference": false, "is_primary_target": true },
+  { "id": "enugu", "name": "Enugu", "temp": 26, "humidity": 68, "rainfall": 1600, "altitude": 223, "zone": "Replication Target", "is_reference": false, "is_primary_target": false },
+  { "id": "ibadan", "name": "Ibadan", "temp": 28, "humidity": 72, "rainfall": 1200, "altitude": 227, "zone": "Lowland", "is_reference": false, "is_primary_target": false },
+  { "id": "abeokuta", "name": "Abeokuta", "temp": 29, "humidity": 75, "rainfall": 1100, "altitude": 90, "zone": "Lowland", "is_reference": false, "is_primary_target": false },
+  { "id": "kano", "name": "Kano", "temp": 30, "humidity": 45, "rainfall": 700, "altitude": 472, "zone": "Dry Savanna", "is_reference": false, "is_primary_target": false },
+  { "id": "calabar", "name": "Calabar", "temp": 27, "humidity": 85, "rainfall": 2800, "altitude": 62, "zone": "Humid Lowland", "is_reference": false, "is_primary_target": false },
+  { "id": "port_harcourt", "name": "Port Harcourt", "temp": 28, "humidity": 88, "rainfall": 2400, "altitude": 18, "zone": "Humid Lowland", "is_reference": false, "is_primary_target": false },
+  { "id": "maiduguri", "name": "Maiduguri", "temp": 33, "humidity": 35, "rainfall": 600, "altitude": 354, "zone": "Arid", "is_reference": false, "is_primary_target": false }
+]
