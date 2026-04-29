@@ -3,7 +3,6 @@ export function calculateScore(crop, location) {
   let humidityScore = 0;
   let rainfallScore = 0;
   let altitudeScore = 0;
-  let phScore = 100;
 
   const temp = location.temp;
   if (temp >= crop.optimal_temp_min && temp <= crop.optimal_temp_max) {
@@ -40,7 +39,7 @@ export function calculateScore(crop, location) {
     altitudeScore = 100;
   }
 
-  return Math.round(tempScore * 0.35 + humidityScore * 0.20 + rainfallScore * 0.15 + altitudeScore * 0.20 + phScore * 0.10);
+  return Math.round(tempScore * 0.40 + humidityScore * 0.20 + rainfallScore * 0.15 + altitudeScore * 0.25);
 }
 
 export function getStatus(score) {

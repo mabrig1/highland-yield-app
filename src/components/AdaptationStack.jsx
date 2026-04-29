@@ -20,7 +20,7 @@ export default function AdaptationStack({ interventions, baseScore }) {
         const runningScore = Math.min(100, baseScore + interventions.slice(0, index + 1).reduce((s, i) => s + i.boost, 0));
         const isOpen = expanded === index;
         return (
-          <div key={index} className="border border-gray-200 rounded-lg mb-2 overflow-hidden">
+          <div key={item.name} className="border border-gray-200 rounded-lg mb-2 overflow-hidden">
             <button onClick={() => setExpanded(isOpen ? null : index)} className="w-full flex items-center justify-between p-3 text-left bg-gray-50 hover:bg-gray-100">
               <div className="flex items-center gap-2 flex-wrap">
                 <span className="font-semibold text-sm text-gray-800">{index + 1}. {item.name}</span>

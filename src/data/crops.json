@@ -6,7 +6,7 @@
     "soil_ph_min": 5.0, "soil_ph_max": 6.5, "heat_sensitivity": "high",
     "waterlogging_sensitivity": "high", "altitude_min": 500,
     "highland_only": false, "replicable": true, "days_to_harvest": "70-120",
-    "planting_window": "November to February",
+    "planting_window": "November to February", "planting_months": [10,11,0,1],
     "interventions": [
       { "name": "Raised Beds", "boost": 12, "cost": "Low", "description": "Build 30cm raised beds to improve drainage and reduce heat stress in the root zone.", "source": "Local materials — blocks, wood, earth mounds" },
       { "name": "Harmattan Season Planting", "boost": 10, "cost": "Low", "description": "Plant November to February to exploit the natural cool-dry season. Highest ROI timing decision.", "source": "Seasonal — no purchase required" },
@@ -22,7 +22,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 7.0, "heat_sensitivity": "high",
     "waterlogging_sensitivity": "medium", "altitude_min": 200,
     "highland_only": false, "replicable": true, "days_to_harvest": "25-35",
-    "planting_window": "October to February",
+    "planting_window": "October to February", "planting_months": [9,10,11,0,1],
     "interventions": [
       { "name": "Harmattan Timing", "boost": 15, "cost": "Low", "description": "Plant October to February to avoid bolting from excess heat.", "source": "Seasonal — no purchase required" },
       { "name": "Shade Netting", "boost": 10, "cost": "Medium", "description": "40 percent shade net reduces canopy temperature and prevents premature bolting.", "source": "Enugu Agric Supply Market" },
@@ -37,7 +37,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 7.0, "heat_sensitivity": "low",
     "waterlogging_sensitivity": "medium", "altitude_min": 0,
     "highland_only": false, "replicable": true, "days_to_harvest": "50-65",
-    "planting_window": "Year-round, best March to May",
+    "planting_window": "Year-round, best March to May", "planting_months": [0,1,2,3,4,5,6,7,8,9,10,11],
     "interventions": [
       { "name": "Trellis Support", "boost": 8, "cost": "Low", "description": "Install bamboo or wooden trellis for climbing varieties. Improves airflow and yield.", "source": "Local bamboo or timber markets" },
       { "name": "Balanced NPK Fertilizer", "boost": 7, "cost": "Medium", "description": "Apply NPK 15-15-15 at planting for strong root and pod development.", "source": "Notore Agro / Songhai Centre" },
@@ -51,7 +51,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 7.5, "heat_sensitivity": "medium",
     "waterlogging_sensitivity": "medium", "altitude_min": 100,
     "highland_only": false, "replicable": true, "days_to_harvest": "50-70",
-    "planting_window": "November to March",
+    "planting_window": "November to March", "planting_months": [10,11,0,1,2],
     "interventions": [
       { "name": "Harmattan Planting Window", "boost": 12, "cost": "Low", "description": "Plant during cooler months for best root development and sugar content.", "source": "Seasonal" },
       { "name": "Deep Soil Loosening", "boost": 8, "cost": "Low", "description": "Loosen soil to 30cm depth for proper root expansion.", "source": "Practice" },
@@ -65,7 +65,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 6.8, "heat_sensitivity": "medium",
     "waterlogging_sensitivity": "high", "altitude_min": 200,
     "highland_only": false, "replicable": true, "days_to_harvest": "70-80",
-    "planting_window": "November to February",
+    "planting_window": "November to February", "planting_months": [10,11,0,1],
     "interventions": [
       { "name": "Deep Loose Soil Preparation", "boost": 12, "cost": "Low", "description": "Carrots need 40cm of loose stone-free soil. Fork or till deeply before planting.", "source": "Practice" },
       { "name": "Sand-Loam Raised Bed", "boost": 10, "cost": "Low", "description": "Mix 40 percent river sand with loam soil in raised beds. Prevents forking.", "source": "Local river sand from market" },
@@ -79,7 +79,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 7.0, "heat_sensitivity": "medium",
     "waterlogging_sensitivity": "medium", "altitude_min": 0,
     "highland_only": false, "replicable": true, "days_to_harvest": "60-90",
-    "planting_window": "Year-round",
+    "planting_window": "Year-round", "planting_months": [0,1,2,3,4,5,6,7,8,9,10,11],
     "interventions": [
       { "name": "Heat-Tolerant Hybrid Variety", "boost": 12, "cost": "Medium", "description": "Use varieties like Tropimech, UC82B, or Thorgal which tolerate Nigerian heat well.", "source": "NASC Abuja / Dizengoff Nigeria" },
       { "name": "Staking System", "boost": 8, "cost": "Low", "description": "Stake plants at 30cm height for airflow and disease prevention.", "source": "Local bamboo or timber" }
@@ -92,7 +92,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 7.0, "heat_sensitivity": "low",
     "waterlogging_sensitivity": "medium", "altitude_min": 0,
     "highland_only": false, "replicable": true, "days_to_harvest": "60-90",
-    "planting_window": "Year-round",
+    "planting_window": "Year-round", "planting_months": [0,1,2,3,4,5,6,7,8,9,10,11],
     "interventions": [
       { "name": "Consistent Moisture", "boost": 8, "cost": "Low", "description": "Irregular watering causes blossom drop. Maintain even soil moisture.", "source": "Practice" },
       { "name": "Calcium Foliar Spray", "boost": 5, "cost": "Low", "description": "Foliar calcium prevents blossom end rot common during hot dry spells.", "source": "Agric input stores" }
@@ -105,7 +105,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 7.0, "heat_sensitivity": "low",
     "waterlogging_sensitivity": "medium", "altitude_min": 0,
     "highland_only": false, "replicable": true, "days_to_harvest": "50-70",
-    "planting_window": "Year-round",
+    "planting_window": "Year-round", "planting_months": [0,1,2,3,4,5,6,7,8,9,10,11],
     "interventions": [
       { "name": "Trellis Training", "boost": 8, "cost": "Low", "description": "Train vines vertically on trellis to maximise space and improve airflow.", "source": "Local bamboo" }
     ]
@@ -117,7 +117,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 7.0, "heat_sensitivity": "very_high",
     "waterlogging_sensitivity": "medium", "altitude_min": 0,
     "highland_only": false, "replicable": true, "days_to_harvest": "45-60",
-    "planting_window": "November to February only",
+    "planting_window": "November to February only", "planting_months": [10,11,0,1],
     "interventions": [
       { "name": "50 Percent Shade Netting", "boost": 15, "cost": "Medium", "description": "Lettuce bolts above 28 degrees. Shade netting is non-negotiable in Nsukka.", "source": "Enugu Agric Supply Market" },
       { "name": "Hydroponic Container System", "boost": 12, "cost": "High", "description": "NFT or deep water culture eliminates soil heat. Best lettuce quality achievable.", "source": "HydroTech Nigeria Lagos or online" },
@@ -132,7 +132,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 7.0, "heat_sensitivity": "medium",
     "waterlogging_sensitivity": "low", "altitude_min": 0,
     "highland_only": false, "replicable": true, "days_to_harvest": "40-55",
-    "planting_window": "October to March",
+    "planting_window": "October to March", "planting_months": [9,10,11,0,1,2],
     "interventions": [
       { "name": "Partial Shade Planting", "boost": 10, "cost": "Low", "description": "Plant under light shade from taller crops or trees. Reduces bolting risk.", "source": "Intercrop with maize or tall crops" },
       { "name": "High Nitrogen Feeding", "boost": 8, "cost": "Low", "description": "Apply urea or organic compost at 3-week intervals.", "source": "Notore Agro or local compost" }
@@ -145,7 +145,7 @@
     "soil_ph_min": 5.5, "soil_ph_max": 6.5, "heat_sensitivity": "high",
     "waterlogging_sensitivity": "medium", "altitude_min": 600,
     "highland_only": true, "replicable": true, "days_to_harvest": "90-120",
-    "planting_window": "November to February",
+    "planting_window": "November to February", "planting_months": [10,11,0,1],
     "varieties": ["Chandler", "Camarosa", "Festival"],
     "interventions": [
       { "name": "40 to 50 Percent Shade Netting", "boost": 12, "cost": "Medium", "description": "Reduces canopy temperature by 3 to 5 degrees. Non-negotiable for Nsukka strawberry farming.", "source": "Enugu Agric Supply Market or Kano Agro-Input stores" },
@@ -163,7 +163,7 @@
     "soil_ph_min": 5.5, "soil_ph_max": 7.0, "heat_sensitivity": "high",
     "waterlogging_sensitivity": "medium", "altitude_min": 600,
     "highland_only": false, "replicable": true, "days_to_harvest": "60-80",
-    "planting_window": "November to February",
+    "planting_window": "November to February", "planting_months": [10,11,0,1],
     "interventions": [
       { "name": "Thornless Variety Selection", "boost": 10, "cost": "Medium", "description": "Apache and Navaho varieties show better heat adaptation and easier management.", "source": "Specialty nurseries Lagos or online import" },
       { "name": "Shade Netting", "boost": 10, "cost": "Medium", "description": "40 percent shade reduces heat load significantly in lowland zones.", "source": "Enugu Agric Supply Market" },
@@ -178,7 +178,7 @@
     "soil_ph_min": 5.5, "soil_ph_max": 6.5, "heat_sensitivity": "medium",
     "waterlogging_sensitivity": "low", "altitude_min": 400,
     "highland_only": false, "replicable": true, "days_to_harvest": "180-365",
-    "planting_window": "October to March",
+    "planting_window": "October to March", "planting_months": [9,10,11,0,1,2],
     "interventions": [
       { "name": "Partial Shade Planting", "boost": 10, "cost": "Low", "description": "Plant on east-facing slope or beside taller trees for afternoon shade.", "source": "Site selection — no cost" },
       { "name": "Organic Mulching", "boost": 8, "cost": "Low", "description": "Heavy mulch layer protects shallow roots from surface heat.", "source": "Locally sourced" },
@@ -192,7 +192,7 @@
     "soil_ph_min": 6.5, "soil_ph_max": 8.5, "heat_sensitivity": "low",
     "waterlogging_sensitivity": "high", "altitude_min": 200,
     "highland_only": false, "replicable": true, "days_to_harvest": "90-180",
-    "planting_window": "April to June",
+    "planting_window": "April to June", "planting_months": [3,4,5],
     "interventions": [
       { "name": "Reduce Watering Frequency", "boost": 10, "cost": "Low", "description": "Goji thrives in drier conditions. Water once every 3 to 4 days maximum.", "source": "Practice — no cost" },
       { "name": "Full Sun Exposure", "boost": 8, "cost": "Low", "description": "Do not shade goji berry. It needs maximum direct sunlight for fruiting.", "source": "Site selection" },
@@ -206,7 +206,7 @@
     "soil_ph_min": 5.6, "soil_ph_max": 6.2, "heat_sensitivity": "very_high",
     "waterlogging_sensitivity": "high", "altitude_min": 900,
     "highland_only": true, "replicable": false, "days_to_harvest": "60-90",
-    "planting_window": "Jos only — October to December",
+    "planting_window": "Jos only — October to December", "planting_months": [9,10,11],
     "interventions": []
   },
   {
@@ -216,7 +216,7 @@
     "soil_ph_min": 4.0, "soil_ph_max": 5.5, "heat_sensitivity": "high",
     "waterlogging_sensitivity": "medium", "altitude_min": 800,
     "highland_only": true, "replicable": true, "days_to_harvest": "60-90",
-    "planting_window": "November to February",
+    "planting_window": "November to February", "planting_months": [10,11,0,1],
     "interventions": [
       { "name": "Soil Acidification with Sulfur", "boost": 15, "cost": "High", "description": "Apply elemental sulfur 3 months before planting to reach pH 4.5 to 5.0.", "source": "Agri-input stores Abuja or online" },
       { "name": "Raised Bed with Peat Moss", "boost": 12, "cost": "High", "description": "Build raised bed using 60 percent peat moss mix to maintain acidic pH.", "source": "Specialty gardening suppliers Lagos" },
@@ -230,7 +230,7 @@
     "soil_ph_min": 6.0, "soil_ph_max": 7.0, "heat_sensitivity": "very_high",
     "waterlogging_sensitivity": "high", "altitude_min": 1000,
     "highland_only": true, "replicable": false, "days_to_harvest": "90-120",
-    "planting_window": "Jos only — October to November",
+    "planting_window": "Jos only — October to November", "planting_months": [9,10],
     "interventions": []
   },
   {
@@ -240,7 +240,7 @@
     "soil_ph_min": 4.0, "soil_ph_max": 5.0, "heat_sensitivity": "very_high",
     "waterlogging_sensitivity": "none", "altitude_min": 1200,
     "highland_only": true, "replicable": false, "days_to_harvest": "365",
-    "planting_window": "Not recommended anywhere in Nigeria",
+    "planting_window": "Not recommended anywhere in Nigeria", "planting_months": [],
     "interventions": []
   }
 ]
